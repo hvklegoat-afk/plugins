@@ -1,0 +1,11 @@
+{
+  "name": "Suite",
+  "description": "Local selfbot tools: custom activity and status, auto react, spam, purge, calculator, converter, translator, plus a view-all-channels toggle with permissions and role member lists.",
+  "authors": [
+    {
+      "name": "local"
+    }
+  ],
+  "main": "index.js",
+  "hash": "0ef98f044f1f939da22e77769c4568aeabfeb7caed3a57cbf69f053bb3272d2b"
+}
