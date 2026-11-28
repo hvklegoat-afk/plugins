@@ -1,0 +1,11 @@
+{
+  "name": "Message Logger",
+  "description": "Keeps deleted messages visible and records deleted and edited messages, with a searchable log in the plugin settings.",
+  "authors": [
+    {
+      "name": "local"
+    }
+  ],
+  "main": "index.js",
+  "hash": "ceaad60012809bb4e00d7fe9ff57aa77a534296b6655c02268e0faa3d77db708"
+}
