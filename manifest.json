@@ -1,0 +1,11 @@
+{
+  "name": "Quest Completer",
+  "description": "Auto-enrolls and completes Discord quests (video and activity) from your phone. Game and stream quests are desktop-only and are skipped.",
+  "authors": [
+    {
+      "name": "local"
+    }
+  ],
+  "main": "index.js",
+  "hash": "17dc6ad14950251544873b23e089b8a4703f92b7f3398ada3e5bc8aa851d8fe1"
+}
